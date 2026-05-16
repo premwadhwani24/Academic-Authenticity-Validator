@@ -1,0 +1,30 @@
+{
+  "total_processed": 9,
+  "by_type": {
+    "legacy_physical": 7,
+    "legacy_digital": 0,
+    "new_blockchain": 2,
+    "hybrid": 0
+  },
+  "by_result": {
+    "verified": 0,
+    "rejected": 9,
+    "pending_review": 0
+  },
+  "average_processing_time": {
+    "new_blockchain": [
+      0.000148,
+      0.000135
+    ],
+    "legacy_physical": [
+      2.385596,
+      2.89489,
+      1.319337,
+      1.82585,
+      1.777779,
+      1.492603,
+      3.169808
+    ]
+  },
+  "last_updated": "2026-01-26T15:39:58.747138"
+}
